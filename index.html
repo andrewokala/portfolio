@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d0c">
+  <meta name="description" content="Ahnd Rhu — AI-native software engineer building thoughtful software, backend systems, and useful digital products.">
+  <title>OAO — AI-Native Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b0d0c;--panel:#111513;--panel2:#151b17;--text:#f1f3ee;--muted:#9ba59d;--line:#27312b;--accent:#c6f36a;--accent2:#a9d94e;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b2a1d 0,transparent 34%),var(--bg);color:var(--text);font-family:Manrope,system-ui,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-weight:800;letter-spacing:-.06em;font-size:20px}.brand span{color:var(--accent)}
+    nav{display:flex;gap:28px;color:var(--muted);font-size:13px}nav a:hover,.text-link:hover{color:var(--accent)}
+    .availability{font:11px "DM Mono",monospace;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center;gap:9px}
+    .dot{width:7px;height:7px;background:var(--accent);border-radius:50%;box-shadow:0 0 14px #c6f36a88}
+    .hero{padding:112px 0 88px;max-width:900px}.eyebrow,.kicker{font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.16em;color:var(--accent)}
+    h1{font-size:clamp(46px,8vw,88px);line-height:1.04;letter-spacing:-.075em;margin:24px 0 26px;font-weight:700}
+    h1 em{font-style:normal;color:var(--accent)}.intro{max-width:650px;color:#b4bdb6;font-size:17px;line-height:1.85}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 18px;border:1px solid var(--line);border-radius:6px;font-size:13px;font-weight:700;transition:.2s}
+    .btn.primary{background:var(--accent);border-color:var(--accent);color:#11170b}.btn.primary:hover{background:#d6ff83;transform:translateY(-2px)}
+    .btn.secondary:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}
+    .meta-strip{display:flex;gap:34px;flex-wrap:wrap;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.08em}
+    .meta-strip b{color:var(--text);font-weight:500;margin-left:8px}
+    section{padding:88px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:30px}
+    h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.06em;line-height:1.1;margin:12px 0 0}
+    .section-note{max-width:360px;color:var(--muted);font-size:13px}
+    .projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .project{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:10px;padding:26px;min-height:310px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:.25s}
+    .project:hover{border-color:#718d4b;transform:translateY(-3px)}
+    .project:before{content:"";position:absolute;width:170px;height:170px;border:1px solid #c6f36a18;border-radius:50%;right:-75px;top:-75px;box-shadow:0 0 0 22px #c6f36a08,0 0 0 44px #c6f36a05}
+    .project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
+    .number{font:12px "DM Mono",monospace;color:var(--accent)}.status{font:10px "DM Mono",monospace;color:var(--muted);border:1px solid var(--line);padding:5px 8px;border-radius:3px;text-transform:uppercase;letter-spacing:.08em}
+    h3{font-size:23px;letter-spacing:-.05em;margin:0 0 10px}.project p{font-size:13px;color:var(--muted);margin:0;max-width:500px}
+    .tags{display:flex;gap:7px;flex-wrap:wrap;margin:22px 0 25px}.tag{font:10px "DM Mono",monospace;color:#c5cec7;border:1px solid #303b33;border-radius:3px;padding:5px 8px}
+    .project-links{display:flex;gap:18px;margin-top:auto;align-items:center}.text-link{font-size:12px;font-weight:800;color:var(--accent)}
+    .text-link.disabled{color:#6f7971;cursor:not-allowed}.arrow{font-size:16px;margin-left:3px}
+    .capabilities{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+    .cap{padding:24px;background:var(--panel);border-right:1px solid var(--line)}.cap:last-child{border:0}.cap h3{font-size:15px;margin:0 0 9px}.cap p{font-size:12px;color:var(--muted);margin:0}
+    .stack{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}.stack span{padding:9px 12px;background:#131a15;border:1px solid var(--line);border-radius:4px;color:#c4cec6;font:11px "DM Mono",monospace}
+    .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:50px}.about-copy{font-size:14px;color:var(--muted);line-height:1.9}.principle{border-left:2px solid var(--accent);padding:5px 0 5px 20px;color:#dce4dc;font-size:18px;letter-spacing:-.03em}
+    .contact{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:clamp(26px,5vw,52px);display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .contact h2{max-width:550px}.contact p{color:var(--muted);font-size:13px}
+    footer{padding:28px 0 38px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;color:var(--muted);font:10px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.08em}
+    @media(max-width:720px){nav{gap:14px}nav a:nth-child(2){display:none}.hero{padding:82px 0 65px}.projects{grid-template-columns:1fr}.project{min-height:280px}.capabilities{grid-template-columns:1fr}.cap{border-right:0;border-bottom:1px solid var(--line)}.about-grid{grid-template-columns:1fr;gap:20px}.contact{align-items:flex-start;flex-direction:column}section{padding:65px 0}.section-head{align-items:flex-start;flex-direction:column}.section-note{max-width:100%}}
+    @media(max-width:420px){.wrap{width:min(var(--max),calc(100% - 30px))}.availability{font-size:9px}nav{font-size:11px;gap:10px}.meta-strip{gap:15px}.intro{font-size:15px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap topbar">
+    <a class="brand" href="#home">AR<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#approach">Approach</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <div class="availability"><span class="dot"></span> Building in public</div>
+  </header>
+
+  <main>
+    <div class="wrap" id="home">
+      <section class="hero">
+        <div class="eyebrow">AI-native software engineer · Nigeria</div>
+        <h1>I build software<br>with <em>intent.</em></h1>
+        <p class="intro">I'm Onminyi Andrew Okala — an engineer focused on building useful digital products, dependable backend systems, and thoughtful web experiences. I use AI as an engineering multiplier: to explore, reason, build, test, and improve — not as a substitute for understanding.</p>
+        <div class="actions">
+          <a class="btn primary" href="#work">Explore my work <span class="arrow">↘</span></a>
+          <a class="btn secondary" href="https://github.com/andrewokala" target="_blank" rel="noreferrer">GitHub profile ↗</a>
+          <a class="btn secondary" href="#contact">Get in touch</a>
+        </div>
+      </section>
+      <div class="meta-strip">
+        <span>Focus <b>AI-native engineering</b></span>
+        <span>Core <b>Python · Backend · Web</b></span>
+        <span>Mindset <b>Build · Verify · Improve</b></span>
+      </div>
+    </div>
+
+    <section class="wrap" id="work">
+      <div class="section-head">
+        <div><div class="kicker">01 / Selected work</div><h2>Projects with purpose.</h2></div>
+        <p class="section-note">A selection of systems and applications built through hands-on engineering. Each project highlights the problem space, implementation, and technical thinking.</p>
+      </div>
+      <div class="projects">
+        <article class="project">
+          <div class="project-top"><span class="number">01 — WEB PLATFORM</span><span class="status">Built · deployment-ready</span></div>
+          <h3>Abiding Grace Christian Worship Center</h3>
+          <p>A full-stack church website designed to make information, ministry content, service schedules, and visitor engagement accessible. Includes Django-powered content management, secure contact and prayer-request flows, SEO metadata, and production deployment configuration.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Django 5</span><span class="tag">PostgreSQL</span><span class="tag">Redis</span><span class="tag">HTML / CSS</span><span class="tag">WhiteNoise</span></div>
+          <div class="project-links"><a class="text-link" href="https://github.com/andrewokala/AGCWC.git" data-repo="agcwc">Repository <span class="arrow">↗</span></a><a class="text-link" href="#" data-live="agcwc">Live site <span class="arrow">↗</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="number">02 — FINTECH BACKEND</span><span class="status">Backend engineering</span></div>
+          <h3>Godand Bank</h3>
+          <p>Backend banking and authentication work focused on secure account access and transaction integrity. Implemented and tested JWT authentication, refresh-token rotation and reuse rejection, session revocation, ownership isolation, idempotency, audit logging, and transfer safety.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">REST APIs</span><span class="tag">JWT</span><span class="tag">Redis</span><span class="tag">SQL</span><span class="tag">Pytest</span></div>
+          <div class="project-links"><a class="text-link" href="#" data-repo="godand">Repository <span class="arrow">↗</span></a><span class="status">Track B · auth/API</span></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="number">03 — PYTHON PROJECT</span><span class="status">Core logic tested</span></div>
+          <h3>Mystery Island</h3>
+          <p>A text-based adventure game built around a small world map, resource constraints, inventory, and conditional progression. Game rules are separated from terminal input/output, making the core behavior easier to test and extend.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">Standard Library</span><span class="tag">Game Logic</span><span class="tag">State Management</span><span class="tag">Testing</span></div>
+          <div class="project-links"><a class="text-link" href="#" data-repo="mystery">Repository <span class="arrow">↗</span></a></div>
+        </article>
+        <article class="project">
+          <div class="project-top"><span class="number">04 — ENGINEERING PRACTICE</span><span class="status">Ongoing learning</span></div>
+          <h3>Python Engineering Foundations</h3>
+          <p>A structured, test-first learning track covering modular design, validation, exceptions, JSON persistence, HTTP fundamentals, and automated testing — with an emphasis on understanding behavior and verifying changes.</p>
+          <div class="tags"><span class="tag">Python</span><span class="tag">pytest</span><span class="tag">HTTP</span><span class="tag">JSON</span><span class="tag">Modular Design</span></div>
+          <div class="project-links"><span class="status">Learning track · not a standalone repo</span></div>
+        </article>
+      </div>
+      <p style="color:var(--muted);font-size:11px;margin-top:18px">Repository and live-site buttons are ready to connect. Add the exact URLs in the configuration at the bottom of this file before publishing.</p>
+    </section>
+
+    <section class="wrap" id="approach">
+      <div class="section-head"><div><div class="kicker">02 / Engineering approach</div><h2>How I work.</h2></div></div>
+      <div class="capabilities">
+        <div class="cap"><div class="kicker">01</div><h3>Understand the system</h3><p>Break problems down, clarify constraints, map behavior, and choose an implementation that fits the actual need.</p></div>
+        <div class="cap"><div class="kicker">02</div><h3>Build with discipline</h3><p>Write modular code, validate inputs, protect boundaries, and keep responsibilities clear.</p></div>
+        <div class="cap"><div class="kicker">03</div><h3>Verify the result</h3><p>Use automated tests, system checks, and careful review to establish confidence before shipping.</p></div>
+      </div>
+      <div class="stack" aria-label="Technology areas"><span>Python</span><span>Django</span><span>REST APIs</span><span>PostgreSQL</span><span>Redis</span><span>JWT</span><span>pytest</span><span>Git & GitHub</span><span>HTML</span><span>CSS</span><span>Linux</span><span>AI-assisted workflows</span></div>
+    </section>
+
+    <section class="wrap" id="about">
+      <div class="about-grid">
+        <div><div class="kicker">03 / About</div><h2>Curious by default.<br>Intentional by design.</h2></div>
+        <div><p class="about-copy">I'm developing as an AI-native software engineer, combining software fundamentals with practical AI-assisted workflows. My focus is not simply getting code generated — it's understanding the system, making sound engineering decisions, testing assumptions, and delivering software that people can actually use.</p><p class="principle">AI should amplify engineering judgment, not replace it.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="contact">
+      <div class="contact">
+        <div><div class="kicker">04 / Contact</div><h2>Have a problem worth solving?</h2><p>I'm open to meaningful collaborations, engineering opportunities, and conversations about building useful technology.</p></div>
+        <div class="actions">
+          <a class="btn primary" href="mailto:ahndrhu25@gmail.com">Email me ↗</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/andrew-onminyi-05226a424/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Ahnd Rhu</span><span>Built with clarity · Tested with intent</span></footer>
+
+  <script>
+    // Replace the empty strings with your real repository/live URLs.
+    // Example: agcwc: "https://github.com/YOUR-USERNAME/AGCWC"
+    const PROJECT_LINKS = {
+      agcwc: "https://github.com/andrewokala/AGCWC",
+      godand: "https://github.com/andrewokala/godand-bank",
+      mystery: "https://github.com/andrewokala/mystery-island"
+    };
+
+    const LIVE_LINKS = {
+      agcwc: ""
+    };
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.querySelectorAll("[data-repo]").forEach(link => {
+      const url = PROJECT_LINKS[link.dataset.repo];
+      if (url) { link.href = url; link.target = "_blank"; link.rel = "noreferrer"; }
+      else { link.classList.add("disabled"); link.setAttribute("aria-disabled", "true"); link.title = "Add the repository URL in PROJECT_LINKS"; link.addEventListener("click", e => e.preventDefault()); }
+    });
+    document.querySelectorAll("[data-live]").forEach(link => {
+      const url = LIVE_LINKS[link.dataset.live];
+      if (url) { link.href = url; link.target = "_blank"; link.rel = "noreferrer"; }
+      else { link.classList.add("disabled"); link.setAttribute("aria-disabled", "true"); link.title = "Add the live website URL in LIVE_LINKS"; link.addEventListener("click", e => e.preventDefault()); }
+    });
+  </script>
+</body>
+</html>
